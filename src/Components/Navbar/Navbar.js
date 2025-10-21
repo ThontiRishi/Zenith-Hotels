@@ -1,6 +1,6 @@
 
 import React, { useState } from 'react'
-import './Navbar.css'
+import './navbar1.css'
 import { Link } from 'react-router-dom'
 import { MdClose } from "react-icons/md";
 import { FaChevronRight } from "react-icons/fa";
