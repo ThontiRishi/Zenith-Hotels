@@ -1,5 +1,6 @@
+
 import React, { useState } from 'react'
-import './navbar.css'
+import './Navbar.css'
 import { Link } from 'react-router-dom'
 import { MdClose } from "react-icons/md";
 import { FaChevronRight } from "react-icons/fa";
@@ -82,7 +83,7 @@ export default function Navbar() {
                     </div>
                 </div>
 
-              <div className='box flex_space'>
+              {/* <div className='box flex_space'>
                  <div className='icons' >
                     <FaRegEnvelope className='header-icons'/>
                     </div>
@@ -90,7 +91,7 @@ export default function Navbar() {
                         <h4>Mail us</h4>
                         <Link to="/contact">infozenith@gmail.com</Link>
                     </div>
-                </div>
+                </div> */}
 
 
             </div>

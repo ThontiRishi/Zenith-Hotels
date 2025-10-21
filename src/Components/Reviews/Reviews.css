@@ -58,3 +58,193 @@
     grid-template-columns: repeat(1, 1fr);
   }
 }
+
+/* ----------------- Responsive Breakpoints for Reviews ----------------- */
+
+/* ≤360px */
+@media (max-width: 360px) {
+  .Reviews .container.grid1 {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 0 10px;
+  }
+
+  .Reviews .box {
+    padding: 14px;
+  }
+
+  .Reviews .box p {
+    font-size: 12px;
+    line-height: 20px;
+  }
+
+  .Reviews .box img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .Reviews .box h3 {
+    font-size: 14px;
+  }
+
+  .Reviews .box i {
+    font-size: 120px;
+    left: 30%;
+  }
+
+  .Reviews .box .ratings svg {
+    font-size: 12px;
+  }
+}
+
+/* 361px–480px */
+@media (min-width: 361px) and (max-width: 480px) {
+  .Reviews .container.grid1 {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 0 14px;
+  }
+
+  .Reviews .box {
+    padding: 16px;
+  }
+
+  .Reviews .box p {
+    font-size: 13px;
+  }
+
+  .Reviews .box img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .Reviews .box h3 {
+    font-size: 15px;
+  }
+
+  .Reviews .box i {
+    font-size: 130px;
+    left: 32%;
+  }
+
+  .Reviews .box .ratings svg {
+    font-size: 13px;
+  }
+}
+
+/* 481px–767px */
+@media (min-width: 481px) and (max-width: 767px) {
+  .Reviews .container.grid1 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    padding: 0 18px;
+  }
+
+  .Reviews .box {
+    padding: 18px;
+  }
+
+  .Reviews .box p {
+    font-size: 13.5px;
+  }
+
+  .Reviews .box img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .Reviews .box h3 {
+    font-size: 15.5px;
+  }
+
+  .Reviews .box i {
+    font-size: 140px;
+    left: 34%;
+  }
+
+  .Reviews .box .ratings svg {
+    font-size: 14px;
+  }
+}
+
+/* 768px–991px */
+@media (min-width: 768px) and (max-width: 991px) {
+  .Reviews .container.grid1 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 0 24px;
+  }
+
+  .Reviews .box {
+    padding: 20px;
+  }
+
+  .Reviews .box img {
+    width: 90px;
+    height: 90px;
+  }
+
+  .Reviews .box h3 {
+    font-size: 16px;
+  }
+
+  .Reviews .box i {
+    font-size: 150px;
+  }
+}
+
+/* 992px–1199px */
+@media (min-width: 992px) and (max-width: 1199px) {
+  .Reviews .container.grid1 {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    padding: 0 28px;
+  }
+
+  .Reviews .box p {
+    font-size: 14px;
+  }
+
+  .Reviews .box img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .Reviews .box h3 {
+    font-size: 17px;
+  }
+}
+
+/* 1200px–1439px */
+@media (min-width: 1200px) and (max-width: 1439px) {
+  .Reviews .container.grid1 {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 26px;
+    padding: 0 36px;
+  }
+
+  .Reviews .box h3 {
+    font-size: 17.5px;
+  }
+
+  .Reviews .box p {
+    font-size: 14.5px;
+  }
+}
+
+/* ≥1440px */
+@media (min-width: 1440px) {
+  .Reviews .container.grid1 {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    padding: 0 48px;
+  }
+
+  .Reviews .box h3 {
+    font-size: 18px;
+  }
+
+  .Reviews .box p {
+    font-size: 15px;
+  }
+}

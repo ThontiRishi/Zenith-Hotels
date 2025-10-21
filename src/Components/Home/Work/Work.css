@@ -24,3 +24,133 @@
     grid-template-columns: repeat(1, 1fr);
   }
 }
+/* ========== Base Styles (Already in your file) ========== */
+.works {
+  text-align: center;
+}
+.works img {
+  width: auto;
+  height: auto;
+}
+.works .box {
+  padding: 40px 20px;
+  background-color: #fff;
+  box-shadow: 0 0.5rem 1rem rgb(0 0 0 / 15%);
+}
+.works h2 {
+  font-weight: 500;
+  font-size: 20px;
+  margin: 15px 0;
+}
+.works p {
+  font-size: 14px;
+}
+
+/* ========== Extra Large Screens (≥1200px) ========== */
+@media screen and (min-width: 1200px) {
+  .works .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+  }
+  .works .box {
+    padding: 50px 30px;
+  }
+  .works h2 {
+    font-size: 24px;
+  }
+  .works p {
+    font-size: 16px;
+  }
+}
+
+/* ========== Large Screens (992px–1199px) ========== */
+@media screen and (max-width: 1199px) and (min-width: 992px) {
+  .works .grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+  }
+  .works .box {
+    padding: 40px 25px;
+  }
+  .works h2 {
+    font-size: 22px;
+  }
+  .works p {
+    font-size: 15px;
+  }
+}
+
+/* ========== Medium Screens (768px–991px) ========== */
+@media screen and (max-width: 991px) and (min-width: 768px) {
+  .works .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+  .works .box {
+    padding: 35px 20px;
+  }
+  .works h2 {
+    font-size: 20px;
+  }
+  .works p {
+    font-size: 14px;
+  }
+}
+
+/* ========== Small Screens (576px–767px) ========== */
+@media screen and (max-width: 767px) and (min-width: 576px) {
+  .works .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .works .box {
+    padding: 30px 18px;
+  }
+  .works h2 {
+    font-size: 18px;
+  }
+  .works p {
+    font-size: 13px;
+  }
+}
+
+/* ========== Extra Small Screens (<576px) ========== */
+@media screen and (max-width: 575px) {
+  .works .grid {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 15px;
+  }
+  .works .box {
+    padding: 25px 15px;
+  }
+  .works h2 {
+    font-size: 16px;
+  }
+  .works p {
+    font-size: 12px;
+  }
+  .works img {
+    width: 80px;
+    height: auto;
+  }
+}
+
+/* ========== Very Small Screens (<360px) ========== */
+@media screen and (max-width: 360px) {
+  .works .grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 0 10px;
+  }
+  .works .box {
+    padding: 20px 10px;
+  }
+  .works h2 {
+    font-size: 14px;
+  }
+  .works p {
+    font-size: 11px;
+    line-height: 18px;
+  }
+}
