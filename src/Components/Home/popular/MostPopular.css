@@ -1,6 +1,9 @@
+
 .popular {
   position: relative;
+  margin-bottom: 80px; 
 }
+
 .popular::after {
   content: "";
   width: 100%;
@@ -11,34 +14,75 @@
   left: 0;
   z-index: -1;
 }
+
+/* ---------- Image Styling ---------- */
 .popular img {
   width: 100%;
+  height: 250px;
+  border-radius: 10px;
+  object-fit: cover;
 }
+
+.popular .imgae {
+  position: relative;
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+}
+
+.popular .imgae img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* ---------- Border Utility ---------- */
+.border {
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.border:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* ---------- Cards ---------- */
 .popular .card {
   margin: 10px;
 }
+
 .popular .item {
   padding: 20px;
   border: 1px solid rgba(0, 0, 0, 0.1);
-  border-radius: 5px;
+  border-radius: 10px;
   margin: 10px;
+  background: #fff;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+  min-height: 420px; /* Equal height for all */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
-.popular .imgae {
-  position: relative;
+
+.popular .item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
-.popular .imgae i {
-  position: absolute;
-  bottom: 0;
-  color: white;
-  margin: 20px;
-}
-.popular .imgae i label {
-  margin-left: 10px;
-  font-weight: normal;
-}
+
 .popular .details {
   text-align: center;
+  flex-grow: 1;
 }
+.popular .details h3 i {
+  color: #222;
+}
+
 .popular .rate {
   display: flex;
   justify-content: center;
@@ -46,47 +90,56 @@
   font-size: 13px;
   color: grey;
 }
+
 .popular .rate i {
   margin: 2px;
 }
+
+/* ---------- Headings ---------- */
 .popular .cards h2 {
   font-weight: 500;
   font-size: 20px;
   color: #31b675;
   position: relative;
   margin-bottom: 30px;
+  text-align: center;
 }
+
 .popular .cards h2::after {
   position: absolute;
   content: "";
   bottom: -10px;
-  left: 45%;
+  left: 50%;
+  transform: translateX(-50%);
   height: 1px;
   width: 30px;
   background: black;
 }
+
 .popular .cards h2::before {
   position: absolute;
   content: "";
   bottom: -20px;
-  left: 40%;
+  left: 50%;
+  transform: translateX(-50%);
   height: 1px;
   width: 60px;
   background: black;
 }
+
 .popular .cards h3 {
   color: #31b675;
   font-weight: 500;
 }
+
 .popular .cards h3 span {
   color: grey;
   font-weight: 300;
   font-size: 15px;
 }
-.popular .content {
-  margin-bottom: 50px;
-}
-/*----- control btn -------*/
+
+
+
 .popular .control-btn .next,
 .popular .control-btn .prev {
   top: 100%;
@@ -100,9 +153,9 @@
 }
 .popular .control-btn .prev i,
 .popular .control-btn .next i {
-  background: rgba(0, 0, 0, 0.05);
+  background: rgba(0, 0, 0, 0.2);
   color: black;
-  font-size: 15px;
+  font-size: 20px;
   transition: 0.5s;
   border-radius: 50%;
   padding: 5px;
@@ -115,8 +168,27 @@
   padding: 10px;
   border-radius: 50%;
 }
-/*----- control btn -------*/
-@media screen and (max-width: 768px) {
+
+
+
+/* ---------- Extra Large Screens (1440px and above) ---------- */
+@media (min-width: 1440px) {
+  .popular {
+    max-width: 1400px;
+    margin: auto;
+    margin-bottom: 100px;
+  }
+  .popular .imgae,
+  .popular img {
+    height: 300px;
+  }
+  .popular .item {
+    min-height: 440px;
+  }
+  .popular .cards h2 {
+    font-size: 22px;
+  }
+   
   .popular .control-btn .prev {
     left: 40%;
   }
@@ -125,5 +197,157 @@
   }
 }
 
+/* ---------- Large Screens (1200px and below) ---------- */
+@media (max-width: 1200px) {
+  .popular .imgae,
+  .popular img {
+    height: 270px;
+  }
+  .popular .item {
+    min-height: 410px;
+  }
+  .popular .cards h2 {
+    font-size: 18px;
+  }
+  .popular .control-btn .prev {
+    left: 40%;
+  }
+  .popular .control-btn .next {
+    right: 42%;
+  }
+}
 
+/* ---------- Medium Screens (992px and below) ---------- */
+@media (max-width: 992px) {
+  .popular .imgae,
+  .popular img {
+    height: 240px;
+  }
+  .popular .item {
+    min-height: 380px;
+  }
+  .popular .cards h2 {
+    font-size: 17px;
+  }
+  .popular .cards h3 span {
+    font-size: 13px;
+  }
+  .popular .control-btn .prev {
+    left: 38%;
+  }
+  .popular .control-btn .next {
+    right: 38%;
+  }
+}
 
+/* ---------- Tablets (768px and below) ---------- */
+@media (max-width: 768px) {
+  .popular::after {
+    height: 30vh;
+  }
+  .popular .imgae,
+  .popular img {
+    height: 210px;
+  }
+  .popular .item {
+    min-height: 350px;
+    padding: 15px;
+  }
+  .popular .cards h2 {
+    font-size: 16px;
+  }
+  .popular .cards h3 {
+    font-size: 14px;
+  }
+  .popular .rate {
+    font-size: 12px;
+  }
+  .popular .control-btn .prev {
+    left: 36%;
+  }
+  .popular .control-btn .next {
+    right: 36%;
+  }
+}
+
+/* ---------- Mobile Devices (576px and below) ---------- */
+@media (max-width: 576px) {
+  .popular::after {
+    height: 25vh;
+  }
+  .popular .imgae,
+  .popular img {
+    height: 190px;
+  }
+  .popular .item {
+    min-height: 320px;
+    padding: 10px;
+  }
+  .popular .cards h2 {
+    font-size: 15px;
+  }
+  .popular .cards h3 {
+    font-size: 13px;
+  }
+  .popular .rate {
+    font-size: 11px;
+  }
+  .popular .control-btn .prev {
+    left: 34%;
+  }
+  .popular .control-btn .next {
+    right: 34%;
+  }
+}
+
+/* ---------- Extra Small Devices (400px and below) ---------- */
+@media (max-width: 400px) {
+  .popular::after {
+    height: 20vh;
+  }
+  .popular .imgae,
+  .popular img {
+    height: 170px;
+  }
+  .popular .item {
+    min-height: 300px;
+  }
+  .popular .cards h2 {
+    font-size: 14px;
+  }
+  .popular .cards h3 {
+    font-size: 12px;
+  }
+  .popular .control-btn .prev {
+    left: 32%;
+  }
+  .popular .control-btn .next {
+    right: 32%;
+  }
+}
+
+/* ---------- Ultra Small Devices (360px and below) ---------- */
+@media (max-width: 360px) {
+  .popular::after {
+    height: 18vh;
+  }
+  .popular .imgae,
+  .popular img {
+    height: 150px;
+  }
+  .popular .item {
+    min-height: 280px;
+  }
+  .popular .cards h2 {
+    font-size: 13px;
+  }
+  .popular .cards h3 {
+    font-size: 11px;
+  }
+  .popular .control-btn .prev {
+    left: 30%;
+  }
+  .popular .control-btn .next {
+    right: 30%;
+  }
+}

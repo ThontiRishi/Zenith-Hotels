@@ -1,6 +1,7 @@
 import React,{useState} from 'react'
-import Headtitle from '../HeadTitle/Headtitle'
+
 import './design.css'
+import Headtitle from '../Home/HeadTitle/Headtitle'
 
 export default function Register() {
      const [name, setName] = useState("")

@@ -2,7 +2,7 @@ import React from 'react'
 import AboutCard from './AboutCard'
 import { FaArrowRight } from "react-icons/fa";
 import { FaPlayCircle } from "react-icons/fa";
-import Headtitle from '../HeadTitle/Headtitle';
+import Headtitle from '../Home/HeadTitle/Headtitle';
 
 
 

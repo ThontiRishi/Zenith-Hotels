@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { Link, useParams } from "react-router-dom";
 import "./singlepage.css";
-import Headtitle from "../Components/HeadTitle/Headtitle";
+import Headtitle from "../Components/Home/HeadTitle/Headtitle";
 import EmptyFile from "../EmptyFile/EmptyFile";
 import Sdata from "../Components/Destination/SData";
 

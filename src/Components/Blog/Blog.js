@@ -1,5 +1,5 @@
 import React from 'react'
-import Headtitle from '../HeadTitle/Headtitle'
+import Headtitle from '../Home/HeadTitle/Headtitle';
 import AllBlog from './AllBlog'
 
 

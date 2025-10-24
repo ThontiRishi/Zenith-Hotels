@@ -1,5 +1,6 @@
 import React from "react";
-import Headtitle from "../HeadTitle/Headtitle";
+import Headtitle from '../Home/HeadTitle/Headtitle';
+
 import Card from "./Card";
 import GalleryData from "./GalleryData";
 import "./Gallery.css";

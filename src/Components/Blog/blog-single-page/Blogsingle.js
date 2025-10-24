@@ -2,7 +2,8 @@ import React, { useState, useEffect } from "react"
 import { Link, useParams } from "react-router-dom"
 import BlogData from "../BlogData"
 import EmptyFile from "../../../EmptyFile/EmptyFile"
-import HeadTitle from "../../HeadTitle/Headtitle"
+import Headtitle from "../../Home/HeadTitle/Headtitle"
+
 
 const BlogSingle = () => {
   const { id } = useParams()
@@ -17,7 +18,8 @@ const BlogSingle = () => {
 
   return (
     <>
-      <HeadTitle />
+    <Headtitle/>
+      
 
       {item ? (
         <section className="single-page top">

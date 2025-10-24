@@ -67,3 +67,177 @@ article .box2 p {
     flex-direction: column;
   }
 }
+
+/* ------------------------------ Responsive Media Queries for singlepage.css ------------------------------ */
+
+/* ---------- Extra Large Screens (1440px and above) ---------- */
+@media screen and (min-width: 1440px) {
+  .main-content h1 {
+    font-size: 36px;
+  }
+  .main-content p {
+    font-size: 16px;
+    line-height: 28px;
+  }
+  article .box h2 {
+    font-size: 32px;
+  }
+
+}
+
+/* ---------- Large Screens (1025px–1439px) ---------- */
+@media screen and (max-width: 1439px) and (min-width: 1025px) {
+  .main-content h1 {
+    font-size: 34px;
+  }
+  .main-content p {
+    font-size: 15px;
+  }
+  article .box h2 {
+    font-size: 30px;
+  }
+  article .box,
+  article .box2 {
+    padding: 25px;
+  }
+  
+}
+
+/* ---------- Laptops and Tablets Landscape (769px–1024px) ---------- */
+@media screen and (max-width: 1024px) and (min-width: 769px) {
+  .single-page .flex {
+    flex-direction: row;
+    gap: 20px;
+  }
+  .main-content h1 {
+    font-size: 28px;
+  }
+  .main-content p {
+    font-size: 14px;
+  }
+  article .box {
+    padding: 25px;
+  }
+  article .box2 {
+    height: 160px;
+    background-position: center;
+  }
+  
+}
+
+/* ---------- Tablets Portrait (481px–768px) ---------- */
+@media screen and (max-width: 768px) and (min-width: 481px) {
+  .single-page .flex {
+    flex-direction: column;
+    align-items: center;
+  }
+  .main-content h1 {
+    font-size: 26px;
+    text-align: center;
+  }
+  .main-content p {
+    font-size: 14px;
+    line-height: 24px;
+    text-align: center;
+  }
+  article .box {
+    padding: 20px;
+  }
+  article .box2 {
+    height: 150px;
+    padding: 15px;
+  }
+  article .box2 p {
+    font-size: 13px;
+  }
+  .back {
+    position: relative;
+    width: 20%;
+    gap: 5px;
+    max-width: 220px;
+    margin: 0 auto;
+    top: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+  }
+}
+
+/* ---------- Small Phones (361px–480px) ---------- */
+@media screen and (max-width: 480px) and (min-width: 361px) {
+  .single-page .flex {
+    flex-direction: column;
+  }
+  .main-content h1 {
+    font-size: 22px;
+    text-align: center;
+  }
+  .main-content p {
+    font-size: 13px;
+    line-height: 22px;
+  }
+  article .box {
+    padding: 15px;
+  }
+  article .box h2 {
+    font-size: 22px;
+  }
+  article .box2 {
+    height: 140px;
+    padding: 12px;
+  }
+  article .box2 p {
+    font-size: 12.5px;
+  }
+  .back {
+    position: relative;
+    width: 20%;
+    gap: 5px;
+    max-width: 200px;
+    margin: 10px auto;
+    top: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+  }
+}
+
+/* ---------- Extra Small Phones (Up to 360px) ---------- */
+@media screen and (max-width: 360px) {
+  .single-page .flex {
+    flex-direction: column;
+  }
+  .main-content h1 {
+    font-size: 20px;
+    text-align: center;
+  }
+  .main-content p {
+    font-size: 12px;
+    line-height: 20px;
+    text-align: center;
+  }
+  article .box {
+    padding: 12px;
+  }
+  article .box h2 {
+    font-size: 20px;
+  }
+  article .box2 {
+    height: 130px;
+    padding: 10px;
+  }
+  article .box2 p {
+    font-size: 12px;
+  }
+  .back {
+    position: relative;
+    width: 20%;
+    gap: 5px;
+    max-width: 180px;
+    margin: 10px auto;
+    top: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+  }
+}
